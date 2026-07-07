@@ -1,16 +1,47 @@
-# React + Vite
+# Azza ElRashidy — Fashion Designer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive portfolio website showcasing the work of fashion designer Azza ElRashidy. Built with React, Vite, Tailwind CSS, and Framer Motion.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
+[View Live Portfolio](https://azza-portfolio.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Preview
+![Portfolio Preview](/public/images/hero-bg.jpg)
 
-## React Compiler
+## 🎨 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ✨ Luxury fashion design aesthetic
+- 🌙 Dark/Light mode
+- 📱 Fully responsive
+- 🖼️ Interactive portfolio with lightbox
+- 🏆 Awards & certifications section
+- 📝 Client testimonials carousel
+- 🔗 Smooth animations with Framer Motion
+- 🎯 SEO friendly
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Framework:** React 18 + Vite
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Carousel:** Swiper.js
+- **Icons:** React Icons
+- **Deployment:** Vercel / Netlify
+
+## 📦 Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/ahmedemad000/Azza-portfolio.git
+
+# Navigate to project
+cd Azza-portfolio
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
